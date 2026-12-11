@@ -10,9 +10,8 @@ OuterProduct. Each repository holds the results and the code to reproduce them.
 | Repository | Benchmark | Result |
 |---|---|---|
 | [multabench](https://github.com/OuterProduct-ai/multabench) | MulTaBench, core text classification | Kronecker-9B: #2 of 219, Elo 2291 |
-| [relbench](https://github.com/OuterProduct-ai/relbench) | RelBench, 12 entity-classification tasks | Qwen3.5-2B ensemble: mean test AUROC 0.806 (base 0.670) |
+| [relbench](https://github.com/OuterProduct-ai/relbench) | RelBench, 12 entity-classification tasks | Kronecker-2B: mean test AUROC 0.806 (base 0.670) |
 
-Write-up: [Tabular classification with language models](https://www.outerproduct.com/blog/tabular-classification-with-language-models).
 
 ### Skills
 
